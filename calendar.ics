@@ -7,43 +7,14 @@ X-WR-CALNAME:Santa Monica favorable tide windows
 X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:c54c6f18ffd50de80be7e6f9@tide0.klhi.net
-DTSTAMP:20261211T054604Z
-DTSTART:20261212T000000Z
-DTEND:20261212T030000Z
-SUMMARY:Favorable wet-sand run window · 98.0th modeled percentile
-DESCRIPTION:Estimated favorable window lasting 3 hours. Mean raw model sc
- ore 62.3/100\; mean sand score 61.1/100\; confidence 88.0/100. Model-rel
- ative heuristic\, not a probability or beach safety assessment. Check lo
- cal surf\, access\, and water advisories.
-LOCATION:Santa Monica Beach near the Pier
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:46582b36e6b7673213829609@tide0.klhi.net
-DTSTAMP:20261211T054604Z
-DTSTART:20261220T200000Z
-DTEND:20261220T230000Z
-SUMMARY:Extended forecast window · 99.2th modeled percentile
-DESCRIPTION:Extended marine forecast\; confidence is lower than in the fi
- rst week. Estimated favorable window lasting 3 hours. Mean raw model sco
- re 64.9/100\; mean sand score 68.5/100\; confidence 73.0/100. Model-rela
- tive heuristic\, not a probability or beach safety assessment. Check loc
- al surf\, access\, and water advisories.
-LOCATION:Santa Monica Beach near the Pier
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:f13bcfec14d89d72daed6c54@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20261221T200000Z
 DTEND:20261222T000000Z
 SUMMARY:Extended forecast window · 100.0th modeled percentile
 DESCRIPTION:Extended marine forecast\; confidence is lower than in the fi
  rst week. Estimated favorable window lasting 4 hours. Mean raw model sco
- re 73.4/100\; mean sand score 75.0/100\; confidence 71.5/100. Model-rela
+ re 73.4/100\; mean sand score 75.0/100\; confidence 73.0/100. Model-rela
  tive heuristic\, not a probability or beach safety assessment. Check loc
  al surf\, access\, and water advisories.
 LOCATION:Santa Monica Beach near the Pier
@@ -52,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e12ffa4e6c714ed5665e4c16@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20261222T200000Z
 DTEND:20261223T010000Z
 SUMMARY:Extended forecast window · 100.0th modeled percentile
@@ -67,13 +38,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5d05a40aaddd7b44801f562a@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20261223T210000Z
 DTEND:20261224T020000Z
 SUMMARY:Extended forecast window · 100.0th modeled percentile
 DESCRIPTION:Extended marine forecast\; confidence is lower than in the fi
  rst week. Estimated favorable window lasting 5 hours. Mean raw model sco
- re 75.4/100\; mean sand score 77.9/100\; confidence 71.5/100. Model-rela
+ re 75.3/100\; mean sand score 77.9/100\; confidence 71.5/100. Model-rela
  tive heuristic\, not a probability or beach safety assessment. Check loc
  al surf\, access\, and water advisories.
 LOCATION:Santa Monica Beach near the Pier
@@ -82,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:31e2f58e17ad1a011c66e09f@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20261224T220000Z
 DTEND:20261225T030000Z
 SUMMARY:Extended forecast window · 100.0th modeled percentile
@@ -97,13 +68,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f22c258ce008fbd9ad851e37@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20261225T230000Z
 DTEND:20261226T040000Z
 SUMMARY:Extended forecast window · 100.0th modeled percentile
 DESCRIPTION:Extended marine forecast\; confidence is lower than in the fi
  rst week. Estimated favorable window lasting 5 hours. Mean raw model sco
- re 71.6/100\; mean sand score 76.5/100\; confidence 71.5/100. Model-rela
+ re 71.7/100\; mean sand score 76.6/100\; confidence 71.5/100. Model-rela
  tive heuristic\, not a probability or beach safety assessment. Check loc
  al surf\, access\, and water advisories.
 LOCATION:Santa Monica Beach near the Pier
@@ -112,13 +83,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:757e4e26bc7777f02616d15f@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20261227T000000Z
 DTEND:20261227T040000Z
 SUMMARY:Extended forecast window · 100.0th modeled percentile
 DESCRIPTION:Extended marine forecast\; confidence is lower than in the fi
  rst week. Estimated favorable window lasting 4 hours. Mean raw model sco
- re 71.5/100\; mean sand score 76.1/100\; confidence 45.2/100. Model-rela
+ re 72.4/100\; mean sand score 77.2/100\; confidence 71.5/100. Model-rela
  tive heuristic\, not a probability or beach safety assessment. Check loc
  al surf\, access\, and water advisories.
 LOCATION:Santa Monica Beach near the Pier
@@ -126,25 +97,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ddde8a161e0315d16f8b5f9c@tide0.klhi.net
-DTSTAMP:20261211T054604Z
-DTSTART:20261228T020000Z
-DTEND:20261228T040000Z
-SUMMARY:Tide-led outlook (provisional) · 99.9th modeled percentile
-DESCRIPTION:Provisional tide-led outlook only: wave and weather forecasts
-  are not available this far ahead. This event is recalculated daily and 
- may move or disappear as forecasts change. Estimated favorable window la
- sting 2 hours. Mean raw model score 70.1/100\; mean sand score 72.9/100\
- ; confidence 34.0/100. Model-relative heuristic\, not a probability or b
- each safety assessment. Check local surf\, access\, and water advisories
- .
+UID:925ea875b935e818c6d973fb@tide0.klhi.net
+DTSTAMP:20261212T054524Z
+DTSTART:20261228T010000Z
+DTEND:20261228T050000Z
+SUMMARY:Extended forecast window · 99.9th modeled percentile
+DESCRIPTION:Extended marine forecast\; confidence is lower than in the fi
+ rst week. Estimated favorable window lasting 4 hours. Mean raw model sco
+ re 68.0/100\; mean sand score 70.0/100\; confidence 36.5/100. Model-rela
+ tive heuristic\, not a probability or beach safety assessment. Check loc
+ al surf\, access\, and water advisories.
 LOCATION:Santa Monica Beach near the Pier
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bfa8840c1792681443dbcaea@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270104T210000Z
 DTEND:20270104T230000Z
 SUMMARY:Tide-led outlook (provisional) · 99.9th modeled percentile
@@ -161,7 +130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7ee078a6db0545ce8327aa79@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270105T220000Z
 DTEND:20270106T000000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -178,7 +147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c1f536d9709120a08cdab711@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270106T220000Z
 DTEND:20270107T010000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -195,7 +164,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:56bc8b0a2b8620996dec1206@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270107T230000Z
 DTEND:20270108T010000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -212,7 +181,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4e9b695de5d101b63829ce65@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270108T230000Z
 DTEND:20270109T020000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -229,7 +198,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:705766a0eb716bed44b61f6b@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270119T200000Z
 DTEND:20270120T000000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -246,7 +215,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c6166773d42a69eedd9c83cd@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270120T200000Z
 DTEND:20270121T010000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -263,7 +232,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4ab54afe08975a2f94be3e@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270121T210000Z
 DTEND:20270122T010000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -280,7 +249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:846c901cedb2b41efa149939@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270122T220000Z
 DTEND:20270123T020000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -297,7 +266,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0325bce606053d2de21b110c@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270123T230000Z
 DTEND:20270124T020000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -314,7 +283,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:088a397c8a7b5fc8d1980e58@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270125T000000Z
 DTEND:20270125T020000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -330,15 +299,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4fc199a9dbd5a504866e3466@tide0.klhi.net
-DTSTAMP:20261211T054604Z
-DTSTART:20270203T210000Z
-DTEND:20270203T230000Z
+UID:e3d494e726666da3c2d29501@tide0.klhi.net
+DTSTAMP:20261212T054524Z
+DTSTART:20270126T010000Z
+DTEND:20270126T030000Z
 SUMMARY:Tide-led outlook (provisional) · 99.9th modeled percentile
 DESCRIPTION:Provisional tide-led outlook only: wave and weather forecasts
   are not available this far ahead. This event is recalculated daily and 
  may move or disappear as forecasts change. Estimated favorable window la
- sting 2 hours. Mean raw model score 69.7/100\; mean sand score 70.2/100\
+ sting 2 hours. Mean raw model score 69.1/100\; mean sand score 69.3/100\
+ ; confidence 34.0/100. Model-relative heuristic\, not a probability or b
+ each safety assessment. Check local surf\, access\, and water advisories
+ .
+LOCATION:Santa Monica Beach near the Pier
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4fc199a9dbd5a504866e3466@tide0.klhi.net
+DTSTAMP:20261212T054524Z
+DTSTART:20270203T210000Z
+DTEND:20270204T000000Z
+SUMMARY:Tide-led outlook (provisional) · 99.9th modeled percentile
+DESCRIPTION:Provisional tide-led outlook only: wave and weather forecasts
+  are not available this far ahead. This event is recalculated daily and 
+ may move or disappear as forecasts change. Estimated favorable window la
+ sting 3 hours. Mean raw model score 69.3/100\; mean sand score 69.9/100\
  ; confidence 34.0/100. Model-relative heuristic\, not a probability or b
  each safety assessment. Check local surf\, access\, and water advisories
  .
@@ -348,7 +334,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:003fa2da13f55c93892311a4@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270204T220000Z
 DTEND:20270205T000000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -365,14 +351,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:51e28a4fc75720031a832fac@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270205T220000Z
-DTEND:20270206T000000Z
+DTEND:20270206T010000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
 DESCRIPTION:Provisional tide-led outlook only: wave and weather forecasts
   are not available this far ahead. This event is recalculated daily and 
  may move or disappear as forecasts change. Estimated favorable window la
- sting 2 hours. Mean raw model score 71.1/100\; mean sand score 72.5/100\
+ sting 3 hours. Mean raw model score 70.3/100\; mean sand score 71.7/100\
  ; confidence 34.0/100. Model-relative heuristic\, not a probability or b
  each safety assessment. Check local surf\, access\, and water advisories
  .
@@ -382,7 +368,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5ba8bcd37e29df8f5d5a1fa0@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270216T190000Z
 DTEND:20270216T220000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -399,7 +385,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cba7c106c061426be997c9d1@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270217T200000Z
 DTEND:20270217T230000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -416,7 +402,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1f3a200ab1e5eef10479937e@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270218T200000Z
 DTEND:20270219T000000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -433,7 +419,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2bfed548e77a6aa9e947d2b2@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270219T210000Z
 DTEND:20270220T010000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -450,7 +436,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0be4fbd3b4f4ccf590f67204@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270220T220000Z
 DTEND:20270221T010000Z
 SUMMARY:Tide-led outlook (provisional) · 100.0th modeled percentile
@@ -467,7 +453,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4d82819c40070424f893d34b@tide0.klhi.net
-DTSTAMP:20261211T054604Z
+DTSTAMP:20261212T054524Z
 DTSTART:20270221T230000Z
 DTEND:20270222T010000Z
 SUMMARY:Tide-led outlook (provisional) · 99.9th modeled percentile
